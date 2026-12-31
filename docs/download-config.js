@@ -8,7 +8,7 @@ window.GDUPT_DOWNLOADS = {
   androidUrl: 'https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-Android.apk',
   iosIpaUrl: 'https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa',
   iosPwaUrl: './play/',
-  // 夸克网盘全平台合集分享链接（上传完成后自动回填）
-  quarkUrl: '',
+  // 夸克网盘全平台合集分享链接（永久有效、免提取码）
+  quarkUrl: 'https://pan.quark.cn/s/8d2c8c18890b',
   quarkCode: ''
 };

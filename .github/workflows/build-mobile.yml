@@ -126,9 +126,12 @@ jobs:
           unzip -o /tmp/assets/mobile-assets.zip -d _site/play
           python3 -m pip install -q qrcode pillow
           python3 - <<'PY'
-          import qrcode
-          qr = qrcode.make("https://penguin1112345.github.io/gdupt-campus-simulator/play/")
-          qr.save("_site/assets/qr-play.png")
+          import re, pathlib, qrcode
+          qrcode.make("https://penguin1112345.github.io/gdupt-campus-simulator/play/").save("_site/assets/qr-play.png")
+          cfg = pathlib.Path("docs/download-config.js").read_text(encoding="utf-8")
+          m = re.search(r"quarkUrl:\s*'([^']+)'", cfg)
+          if m and m.group(1):
+              qrcode.make(m.group(1)).save("_site/assets/qr-quark.png")
           PY
 
       - uses: actions/upload-pages-artifact@v3

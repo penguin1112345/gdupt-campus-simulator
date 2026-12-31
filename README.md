@@ -1,29 +1,32 @@
-# 广东石油化工学院模拟 · 官渡校区四角色校园版（Windows 单机版）
+# 广东石油化工学院模拟 · 官渡校区四角色校园版
 
-个人制作的广东石油化工学院官渡校区主题 3D 离线单机游戏（Windows 64 位 EXE 版）。  
-无需安装开发环境、无需注册联网，下载解压即可直接双击游玩。
+个人制作的广东石油化工学院官渡校区主题 3D 离线单机游戏。  
+支持 **Windows 64 位 EXE 单机版**、**Android 安卓 APK** 与 **Apple 苹果端（免签名全屏版 + 未签名 IPA）**。
 
-## 下载与开始游玩（Windows 64 位）
+## 下载中心（推荐从下载官网或夸克网盘进入）
 
-- **前往 Releases 页面下载**：[最新单机版下载页](https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest)
-- **直接下载压缩包（约 186.8 MB）**：[GDUPT-Campus-Simulator-v5.4.28-Win64.zip](https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-Win64.zip)
+- 🌐 **专属下载官网**：[https://penguin1112345.github.io/gdupt-campus-simulator/](https://penguin1112345.github.io/gdupt-campus-simulator/)
+- ☁️ **夸克网盘高速下载（永久有效 · 免提取码）**：[https://pan.quark.cn/s/8d2c8c18890b](https://pan.quark.cn/s/8d2c8c18890b)
+- 📦 **GitHub Releases 下载页**：[https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest](https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest)
 
-### 3 步开始
-1. 下载上面的 `GDUPT-Campus-Simulator-v5.4.28-Win64.zip`。
-2. 右键压缩包选择 **全部解压**（请勿直接在压缩包预览窗口中双击运行，也不要单独移动 `.exe` 文件）。
-3. 打开解压后的文件夹，双击 **`广东石油化工学院模拟.exe`** 即可进入校园。
+### 各平台直链（V5.4.28）
 
-> 说明：因 GitHub 普通仓库分支存在单文件 100 MB 体积限制，Windows 单机安装包通过 GitHub Releases 分发，仓库内仅保留说明文档、实机截图与第三方许可声明，不包含网页 HTML 游玩版。
+| 平台 | 下载方式 | 安装与运行说明 |
+| --- | --- | --- |
+| 💻 **Windows 64 位** | [GDUPT-Campus-Simulator-v5.4.28-Win64.zip](https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-Win64.zip)（约 186.8 MB） | 右键全部解压后，双击 `广东石油化工学院模拟.exe` 游玩（勿单独移动 exe） |
+| 📱 **Android 安卓** | [GDUPT-Campus-Simulator-v5.4.28-Android.apk](https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-Android.apk)（约 22.0 MB） | Android 7.0+ 直接安装，自动横屏全屏离线单机运行 |
+| 🍎 **Apple 苹果（免签推荐）** | [打开苹果免签名全屏版](https://penguin1112345.github.io/gdupt-campus-simulator/play/) | 用 Safari 打开 → 点「分享 → 添加到主屏幕」，全屏运行永不掉签 |
+| 🍎 **Apple 苹果（巨魔/自签）** | [GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa](https://github.com/penguin1112345/gdupt-campus-simulator/releases/download/v5.4.28/GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa)（约 20.2 MB） | 使用 TrollStore（巨魔商店）或 AltStore / Sideloadly / 爱思助手签名安装 |
 
 ## V5.4.28 沉浸导览版特色
 
-- **四角色自由切换**：默认角色为奶龙，支持按 `X` / `Shift + X` 随时切换 **奶龙、奶娃、小人、小企鹅**，按 `F7` 可转身挥手。
+- **四角色自由切换**：默认角色为奶龙，支持按 `X` / `Shift + X`（手机点「换角色」）随时切换 **奶龙、奶娃、小人、小企鹅**，按 `F7` 转身挥手。
 - **动态玻璃反射与光影层次**：支持天空、树木与对面楼栋的实时玻璃反射，强化窗框、楼板和阳台阴影层级；高/极致画质效果最佳。
-- **双页新手教程**：首次打开游戏即自动弹出双页教程（`01 页面与玩法` / `02 角色与按键`），可勾选“不再显示该新手教程”；主菜单按钮和局内按 `F1` 可随时重看。
-- **沉浸娱乐操作**：已移除中央准星与命中贴图，取消右键瞄准、右键画线与右键引爆，**直接移动鼠标即可转换视角**；8 种娱乐装备的连续射速已柔和下调约 30%～35%。
-- **靠近建筑实时提示**：走近教学楼、图书馆、食堂、宿舍、办公楼、实验楼、体育馆、南门、西湖等地标时，左下角会自动提示楼名与简短说明。
+- **双页新手教程**：首次打开即自动弹出双页教程（`01 页面与玩法` / `02 角色与按键`），可勾选“不再显示该新手教程”；主菜单按钮和局内 `F1` 可随时重看。
+- **沉浸娱乐操作**：已移除中央准星与命中贴图，取消右键瞄准、右键画线与右键引爆，**直接移动鼠标（手机右半屏滑动）即可转换视角**；8 种娱乐装备的连续射速已柔和下调约 30%～35%。
+- **靠近建筑实时提示**：走近教学楼、图书馆、食堂、宿舍、办公楼、实验楼、体育馆、南门、西湖等地标时，自动提示楼名与简短说明（手机端已避开左摇杆，置于左上角）。
 - **校园手帐与集章**：前往官渡南门、西湖、图书馆、第一食堂、体育馆阅读同学来信并回复，集齐 5 枚印章可生成并保存纪念卡。
-- **100% 离线单机**：进度保存在本地，按 `U` 可随时导出或导入 JSON 存档迁移到其他电脑。
+- **100% 离线单机**：电脑端按 `U` 可导出或导入 JSON 存档迁移到其他电脑。
 
 ## 实机截图
 
@@ -39,29 +42,16 @@
 | --- | --- |
 | ![奶龙挥手](screenshots/character-wave.jpg) | ![集章纪念卡](screenshots/postcard.png) |
 
-## 按键速查
+## 按键速查（电脑键鼠 / 手机触屏）
 
-| 按键 | 功能 |
-| --- | --- |
-| `X` / `Shift + X` | 正向 / 反向切换奶龙、奶娃、小人、小企鹅 |
-| `F1` / `F7` | 查看双页新手教程 / 第三人称挥手 |
-| `直接移动鼠标` | 转换视角（无需按住右键） |
-| `WASD` / `Shift` / `空格` | 移动 / 加速 / 跳跃 |
-| `V` / `空格` / `C` | 切换自由飞行 / 飞行上升 / 下降 |
-| `H` / `Shift + 滚轮` | 切换第一 / 第三人称、调整视距 |
-| `Enter` | 打开校园手帐、阅读同学来信、集章 |
-| `Tab` / `I` | 切换沉浸与完整界面 / 隐藏或恢复界面 |
-| `M` / `[` 或 `]` | 校园地图 / 切换 23 处观景点 |
-| `U` / `Y` | 车库与存档（导出/导入 JSON） / 上下车 |
-| `1`–`8` / 滚轮 | 切换装备（射速已柔和调慢） |
-| `左键` / 按住 `G` / `E` | 使用装备 / 画线连爆 / 引爆 C4 |
-| `P` / `O` | 暂停菜单 / 画质、时间与天气设置 |
-| `F2` / 摄影时按 `X` | 自由摄影 / 截图 |
-
-## 换电脑与存档迁移
-
-- **换电脑**：将 `GDUPT-Campus-Simulator-v5.4.28-Win64.zip` 复制到新电脑（建议预留约 1 GB 可用空间），完整解压后双击 `广东石油化工学院模拟.exe`。
-- **迁移存档**：在旧电脑按 `U` → 点击「导出存档」保存 JSON 文件；到新电脑按 `U` → 点击「导入存档」读取该文件即可。
+| 功能 | 电脑端按键 | 手机端触屏 |
+| --- | --- | --- |
+| 移动 / 转动视角 | `WASD` · 直接移动鼠标 | 左摇杆 · 右半屏滑动 |
+| 切换四角色 / 挥手 | `X` / `Shift + X` · `F7` | 右上角「换角色」 |
+| 跳跃 / 自由飞行 | `空格` / `V`（`C` 下降） | 右下角「跳」/ 右上角「飞行」 |
+| 切换装备 / 使用 | `1–8` 或滚轮 · 左键（`G` 画线 / `E` C4） | 右上角「武器」/ 右下角「发射」 |
+| 校园手帐 / 教程 | `Enter` / `F1` | 右上角「手帐」 |
+| 界面收起 / 地图 / 存档 | `Tab` / `M` / `U`（导出 JSON） | 右上角「界面」切换简洁模式 |
 
 ## 说明与许可
 

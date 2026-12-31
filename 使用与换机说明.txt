@@ -1,29 +1,20 @@
-广东石油化工学院模拟 · 官渡校区四角色校园版 V5.4.28（Windows 64位单机 EXE 版）
+广东石油化工学院模拟 · 官渡校区四角色校园版 V5.4.28（全平台单机版）
 
-本机游玩
-打开同目录下的「广东石油化工学院模拟 - 四角色校园版」文件夹，双击「广东石油化工学院模拟.exe」即可直接启动。
-本目录为纯 Windows 单机 EXE 版本，不包含对外游玩的网页 HTML 版。
+一、在线入口与分享链接
+- 专属下载官网：https://penguin1112345.github.io/gdupt-campus-simulator/
+- 夸克网盘合集（永久有效、免提取码）：https://pan.quark.cn/s/8d2c8c18890b
+- 苹果免签名全屏版：https://penguin1112345.github.io/gdupt-campus-simulator/play/
+- GitHub 仓库主页：https://github.com/penguin1112345/gdupt-campus-simulator
+- GitHub Releases：https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest
 
-发给同学 / 换电脑
-请直接发送同目录下的压缩包：
-  广东石油化工学院模拟 - 四角色校园版 Windows 64位.zip（约 186.8 MB）
-对方完整解压后（请勿直接在压缩包内双击运行），进入文件夹双击「广东石油化工学院模拟.exe」即可游玩。
-请勿只单独发送 exe 文件，以免缺少运行库无法启动。
+二、本文件夹内的三端文件
+- 广东石油化工学院模拟 - 四角色校园版\广东石油化工学院模拟.exe（本机直接启动）
+- 广东石油化工学院模拟 - 四角色校园版 Windows 64位.zip（发给电脑玩家，解压双击 EXE）
+- GDUPT-Campus-Simulator-v5.4.28-Android.apk（安卓手机离线直装）
+- GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa（苹果巨魔 / 自签侧载安装包）
+- 苹果免签名全屏版_扫码即玩.png（iPhone Safari 扫码添加到主屏幕，全屏免签）
+- 00_电脑安卓苹果三端使用说明.txt（三端详细安装指引）
 
-存档导出与迁移
-游戏为 100% 离线单机运行，无需注册或联网。
-如需把进度迁移到另一台电脑：在旧电脑游戏中按 U 打开车库与存档菜单，点击“导出存档”保存 JSON 文件；到新电脑按 U 点击“导入存档”选择该 JSON 文件即可。
-
-操作速查
-- 首次打开自动弹出双页新手教程（01 页面与玩法 / 02 角色与按键），主菜单及局内按 F1 可随时重看。
-- 直接移动鼠标即可转换视角（已取消中央准星/命中贴图和右键瞄准）。
-- X / Shift + X：切换四角色（奶龙、奶娃、小人、小企鹅）；F7：转身挥手。
-- Enter：打开校园手帐，阅读同学来信并收集五枚校园印章；靠近建筑时左下角会自动提示楼名。
-- WASD / Shift / 空格：移动 / 加速 / 跳跃；V：自由飞行（空格上升 / C 下降）。
-- H：切换第一 / 第三人称；Tab：切换沉浸 / 完整界面；I：隐藏或恢复界面。
-- 1–8 或滚轮：切换装备（左键使用，按住 G 移动鼠标画线，按 E 引爆 C4）。
-- M：地图；[ / ]：切换观景点；U：车库与存档；Y：上下车；P：暂停；O：画质与天气；F2：自由摄影。
-
-GitHub 下载与主页
-- 仓库主页：https://github.com/penguin1112345/gdupt-campus-simulator
-- 最新单机版下载页：https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest
+三、换电脑与存档迁移
+发给同学电脑版时请发送整个 ZIP 压缩包（不要只发送 exe）。
+需要迁移进度时：在旧电脑按 U 导出 JSON 存档，到新电脑按 U 导入即可。
