@@ -29,7 +29,16 @@ final class LocalAssetSchemeHandler: NSObject, WKURLSchemeHandler {
         case "svg": mime = "image/svg+xml"
         default: mime = "application/octet-stream"
         }
-        let response = URLResponse(
+        let response = HTTPURLResponse(
+            url: url,
+            statusCode: 200,
+            httpVersion: "HTTP/1.1",
+            headerFields: [
+                "Content-Type": mime,
+                "Content-Length": "\(data.count)",
+                "Access-Control-Allow-Origin": "*"
+            ]
+        ) ?? URLResponse(
             url: url,
             mimeType: mime,
             expectedContentLength: data.count,
