@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.gdupt.campus'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.gdupt.campus"
+        minSdk 24
+        targetSdk 34
+        versionCode 5428
+        versionName "5.4.28"
+    }
+
+    signingConfigs {
+        release {
+            def ks = file("release.keystore")
+            if (ks.exists()) {
+                storeFile ks
+                storePassword System.getenv("KS_PASS") ?: "gdupt5428"
+                keyAlias "gdupt"
+                keyPassword System.getenv("KS_PASS") ?: "gdupt5428"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (file("release.keystore").exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

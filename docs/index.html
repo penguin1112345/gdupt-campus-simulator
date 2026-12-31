@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>广东石油化工学院模拟 · 官渡校区四角色校园版下载中心</title>
+  <meta name="description" content="广东石油化工学院官渡校区 3D 单机模拟器，支持 Windows EXE、Android APK 与 Apple 苹果端（免签名全屏版 + 未签名 IPA）。">
+  <link rel="icon" href="./assets/icon-512.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <img src="./assets/icon-512.png" alt="广油模拟图标">
+        <span>广东石油化工学院模拟 · V5.4.28</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#downloads">下载安装</a>
+        <a href="#features">特色亮点</a>
+        <a href="#gallery">实机截图</a>
+        <a href="#controls">操作速查</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="kicker">GDUPT · GUANDU CAMPUS · 100% OFFLINE</div>
+        <h1>广东石油化工学院模拟<br>四角色校园版</h1>
+        <p class="lead">个人制作的官渡校区 3D 校园漫游与娱乐单机游戏。内置奶龙、奶娃、小人、小企鹅四角色切换，动态玻璃反射光影、双页新手教程与校园手帐集章。支持 Windows、Android 与 Apple iOS。</p>
+        <div class="hero-cta">
+          <a id="primaryBtn" class="btn btn-primary" href="#downloads">选择设备下载</a>
+          <a id="quarkHeroBtn" class="btn btn-mint" href="#quarkCard">夸克网盘高速下载</a>
+          <a class="btn" href="https://github.com/penguin1112345/gdupt-campus-simulator" target="_blank" rel="noopener">GitHub 仓库</a>
+        </div>
+        <div id="deviceTip" class="device-tip"></div>
+      </div>
+      <div class="hero-shot">
+        <img src="./assets/campus-gate.jpg" alt="广油官渡南门实机画面">
+        <span>官渡南门实机 · 无准星沉浸体验</span>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <h2 class="sec-title">全平台下载中心</h2>
+      <p class="sec-sub">校内同学优先推荐使用「夸克网盘」国内高速下载（含电脑 + 安卓 + 苹果全部文件）；也可以直接点击下方各平台直链。</p>
+
+      <div class="cards">
+        <article id="quarkCard" class="card featured">
+          <div>
+            <div class="card-head" style="justify-content:flex-start">
+              <h3>夸克网盘 · 全平台合集（国内高速推荐）</h3>
+              <span class="badge badge-gold">电脑 + 安卓 + 苹果</span>
+            </div>
+            <p style="margin-top:8px">一个文件夹收齐 Windows 64 位 EXE 压缩包、Android APK 安装包、苹果未签名 IPA 侧载包、苹果免签全屏版扫码图及三端图文说明，手机/电脑转存秒下。</p>
+            <div id="quarkMeta" class="meta-line" style="margin-top:6px">链接准备中，稍后自动更新…</div>
+            <div class="actions" style="margin-top:14px">
+              <a id="quarkLinkBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener" aria-disabled="true">打开夸克网盘合集</a>
+              <a id="releasePageBtn" class="btn btn-sm" href="https://github.com/penguin1112345/gdupt-campus-simulator/releases/latest" target="_blank" rel="noopener">查看 GitHub Releases</a>
+            </div>
+          </div>
+          <div id="quarkQrWrap" class="qr-row" hidden>
+            <div class="qr-box">
+              <img id="quarkQrImg" src="" alt="夸克网盘扫码">
+              扫码打开网盘合集
+            </div>
+          </div>
+        </article>
+
+        <article id="winCard" class="card">
+          <div class="card-head">
+            <h3>💻 Windows 64 位单机版（EXE）</h3>
+            <span class="badge">推荐电脑游玩</span>
+          </div>
+          <p>完整离线桌面程序，无需安装开发环境或联网。下载 ZIP 后右键全部解压，打开文件夹双击 <code>广东石油化工学院模拟.exe</code> 即可开玩。</p>
+          <div class="meta-line">体积约 186.8 MB · 解压预留 1 GB 空间 · 支持 U 键导档</div>
+          <div class="actions">
+            <a id="winBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener">下载 Windows 版 ZIP</a>
+          </div>
+        </article>
+
+        <article id="androidCard" class="card">
+          <div class="card-head">
+            <h3>📱 Android 安卓手机版（APK）</h3>
+            <span class="badge">横屏离线直装</span>
+          </div>
+          <p>原生横屏全屏封装，100% 离线单机运行。内置左摇杆、滑屏转视角、发射、跳跃、飞行、切武器、换角色和校园手帐按钮。</p>
+          <div class="meta-line">体积约 24～30 MB · Android 7.0 及以上 · 安装时允许未知来源</div>
+          <div class="actions">
+            <a id="androidBtn" class="btn btn-mint" href="#" target="_blank" rel="noopener">下载 Android APK</a>
+          </div>
+        </article>
+
+        <article id="iosCard" class="card" style="grid-column:1 / -1">
+          <div class="card-head">
+            <h3>🍎 Apple 苹果端（iPhone / iPad 双方案）</h3>
+            <span class="badge badge-gold">免签全屏版 + 未签名 IPA</span>
+          </div>
+          <div class="qr-row" style="justify-content:space-between;align-items:flex-start">
+            <div style="flex:1;min-width:260px">
+              <p><strong>方式一（推荐普通同学 · 免签名永不过期）</strong>：用 Safari 打开「苹果免签名全屏版」，点击底部分享图标 → <strong>「添加到主屏幕」</strong>，桌面生成 App 图标全屏运行。</p>
+              <p style="margin-top:8px"><strong>方式二（巨魔 / 自签用户 · 离线原生包）</strong>：下载未签名 <code>.ipa</code> 安装包，通过 TrollStore（巨魔商店）或 AltStore / Sideloadly / 爱思助手签名安装。</p>
+              <div class="actions" style="margin-top:14px">
+                <a id="iosPwaBtn" class="btn btn-primary" href="./play/">打开苹果免签名全屏版</a>
+                <a id="iosIpaBtn" class="btn" href="#" target="_blank" rel="noopener">下载未签名 IPA 安装包</a>
+              </div>
+            </div>
+            <div class="qr-box">
+              <img src="./assets/qr-play.png" alt="苹果免签名全屏版二维码" onerror="this.parentElement.hidden=true">
+              Safari 扫码添加到主屏幕
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="sec-title">V5.4.28 版本亮点</h2>
+      <p class="sec-sub">围绕沉浸感与校园真实感全面精修。</p>
+      <div class="features">
+        <div class="feat"><b>四角色自由切换</b><p>奶龙（默认）、奶娃、小人、小企鹅，按 X 或点击手机端「换角色」按钮随时切换，F7 转身挥手。</p></div>
+        <div class="feat"><b>动态反射与光影层次</b><p>玻璃幕墙实时反射天空、树木与对面楼栋，加强窗框、楼板和阳台阴影接触质感。</p></div>
+        <div class="feat"><b>双页新手教程</b><p>首次打开即自动弹出「01 页面与玩法 / 02 角色与按键」，可勾选不再显示，F1 随时重看。</p></div>
+        <div class="feat"><b>无准星沉浸操作</b><p>去掉中央准星与命中贴图，取消右键瞄准，直接移动鼠标或右屏滑动即可转视角。</p></div>
+        <div class="feat"><b>靠近建筑实时提示</b><p>走近教学楼、图书馆、食堂、宿舍、办公楼、体育馆、南门、西湖等地标自动提示楼名。</p></div>
+        <div class="feat"><b>校园手帐集章</b><p>前往 5 处校内地点阅读虚构同学来信并回复，集齐五枚印章即可生成并保存纪念卡。</p></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 class="sec-title">实机截图</h2>
+      <p class="sec-sub">以下均为 V5.4.28 实机运行截图。</p>
+      <div class="gallery">
+        <figure><img src="./assets/building-hint.jpg" alt="图书馆玻璃近景与建筑提示"><figcaption>图书馆动态玻璃反射与左下角建筑提示</figcaption></figure>
+        <figure><img src="./assets/character-wave.jpg" alt="奶龙转身挥手"><figcaption>默认主角奶龙与转身挥手动作</figcaption></figure>
+        <figure><img src="./assets/guide-pages.jpg" alt="双页新手教程第一页"><figcaption>首次启动自动弹出：01 页面与玩法</figcaption></figure>
+        <figure><img src="./assets/guide-keys.jpg" alt="双页新手教程第二页"><figcaption>四角色点选切换：02 角色与按键</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="controls">
+      <h2 class="sec-title">操作速查（电脑键鼠 / 手机触屏）</h2>
+      <p class="sec-sub">手机端采用全屏横屏布局，左摇杆移动，右半屏滑动转视角。</p>
+      <table class="keys-table">
+        <thead><tr><th>功能</th><th>电脑端按键</th><th>手机端触屏</th></tr></thead>
+        <tbody>
+          <tr><td>移动 / 转动视角</td><td><kbd>W A S D</kbd> · 直接移动鼠标</td><td>左摇杆 · 右半屏滑动</td></tr>
+          <tr><td>切换四角色 / 挥手</td><td><kbd>X</kbd> / <kbd>F7</kbd></td><td>顶部「换角色」按钮</td></tr>
+          <tr><td>跳跃 / 自由飞行</td><td><kbd>空格</kbd> / <kbd>V</kbd>（<kbd>C</kbd> 下降）</td><td>右下「跳」/ 顶部「飞行」</td></tr>
+          <tr><td>切换装备 / 使用</td><td><kbd>1–8</kbd> 或滚轮 · 左键（<kbd>G</kbd> 画线 / <kbd>E</kbd> C4）</td><td>顶部「武器」/ 右下「发射」</td></tr>
+          <tr><td>校园手帐 / 教程</td><td><kbd>Enter</kbd> / <kbd>F1</kbd></td><td>顶部「手帐」</td></tr>
+          <tr><td>界面收起 / 地图 / 存档</td><td><kbd>Tab</kbd> / <kbd>M</kbd> / <kbd>U</kbd>（导出 JSON）</td><td>顶部「界面」切换简洁模式</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>本作品为个人创作的艺术化校园主题单机程序，来信人物与对话均为虚构，与广东石油化工学院官方无隶属关系。正式传播前请自行确认相关角色形象、校名标识与素材授权。</p>
+      <p>开源仓库：<a href="https://github.com/penguin1112345/gdupt-campus-simulator" target="_blank" rel="noopener">github.com/penguin1112345/gdupt-campus-simulator</a> · <a href="https://github.com/penguin1112345/gdupt-campus-simulator/releases" target="_blank" rel="noopener">全部版本 Releases</a></p>
+    </div>
+  </footer>
+
+  <script src="./download-config.js"></script>
+  <script>
+    (() => {
+      const cfg = window.GDUPT_DOWNLOADS || {};
+      const winBtn = document.getElementById('winBtn');
+      const androidBtn = document.getElementById('androidBtn');
+      const iosIpaBtn = document.getElementById('iosIpaBtn');
+      const iosPwaBtn = document.getElementById('iosPwaBtn');
+      const quarkBtn = document.getElementById('quarkLinkBtn');
+      const quarkMeta = document.getElementById('quarkMeta');
+      const primaryBtn = document.getElementById('primaryBtn');
+      const deviceTip = document.getElementById('deviceTip');
+
+      if (cfg.winUrl) winBtn.href = cfg.winUrl;
+      if (cfg.androidUrl) androidBtn.href = cfg.androidUrl;
+      if (cfg.iosIpaUrl) iosIpaBtn.href = cfg.iosIpaUrl;
+      if (cfg.iosPwaUrl) iosPwaBtn.href = cfg.iosPwaUrl;
+
+      if (cfg.quarkUrl) {
+        quarkBtn.href = cfg.quarkUrl;
+        quarkBtn.removeAttribute('aria-disabled');
+        quarkMeta.textContent = cfg.quarkCode ? '提取码：' + cfg.quarkCode + '（建议转存后高速下载）' : '免提取码，打开即可直接下载三端文件';
+        const qw = document.getElementById('quarkQrWrap');
+        const qi = document.getElementById('quarkQrImg');
+        if (qw && qi) {
+          qi.onerror = () => { qw.hidden = true; };
+          qi.src = './assets/qr-quark.png';
+          qw.hidden = false;
+        }
+      } else {
+        quarkBtn.textContent = '夸克网盘合集（整理上传中）';
+        quarkMeta.textContent = '提示：当前可先使用下方 Windows / Android / Apple 直链下载。';
+      }
+
+      const ua = navigator.userAgent || '';
+      if (/iPhone|iPad|iPod/i.test(ua)) {
+        document.getElementById('iosCard').classList.add('recommended');
+        primaryBtn.textContent = '🍎 苹果免签名全屏版';
+        primaryBtn.href = cfg.iosPwaUrl || './play/';
+        deviceTip.textContent = '检测到 Apple 设备，已为你高亮 iPhone / iPad 双方案（建议用 Safari 添加到主屏幕）。';
+      } else if (/Android/i.test(ua)) {
+        document.getElementById('androidCard').classList.add('recommended');
+        primaryBtn.textContent = '📱 下载安卓 APK';
+        primaryBtn.href = cfg.quarkUrl || cfg.androidUrl || '#androidCard';
+        deviceTip.textContent = '检测到 Android 手机，已为你高亮安卓离线安装包。';
+      } else {
+        document.getElementById('winCard').classList.add('recommended');
+        primaryBtn.textContent = '💻 下载 Windows 版 EXE';
+        primaryBtn.href = cfg.quarkUrl || cfg.winUrl || '#winCard';
+        deviceTip.textContent = '检测到电脑端，推荐下载 Windows 64 位 EXE 单机压缩包（解压即玩）。';
+      }
+    })();
+  </script>
+</body>
+</html>

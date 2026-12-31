@@ -1,0 +1,139 @@
+name: Build Mobile & Deploy Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'android/**'
+      - 'ios/**'
+      - 'docs/**'
+      - '.github/workflows/build-mobile.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mobile-pages
+  cancel-in-progress: false
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: v5.4.28
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Download and unpack game assets
+        run: |
+          mkdir -p /tmp/assets android/app/src/main/assets/game
+          gh release download "$TAG" -p mobile-assets.zip -D /tmp/assets
+          unzip -o /tmp/assets/mobile-assets.zip -d android/app/src/main/assets/game
+
+      - name: Generate release keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore android/app/release.keystore \
+            -alias gdupt \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass gdupt5428 -keypass gdupt5428 \
+            -dname "CN=GDUPT Campus, OU=Community, O=GDUPT Fan, L=Maoming, S=Guangdong, C=CN"
+
+      - name: Build Android APK
+        working-directory: android
+        run: gradle assembleRelease --no-daemon
+
+      - name: Upload APK to Release
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk GDUPT-Campus-Simulator-v5.4.28-Android.apk
+          ls -lh GDUPT-Campus-Simulator-v5.4.28-Android.apk
+          gh release upload "$TAG" GDUPT-Campus-Simulator-v5.4.28-Android.apk --clobber
+
+  build-ios:
+    runs-on: macos-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: v5.4.28
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Download and unpack game assets
+        run: |
+          mkdir -p /tmp/assets ios/CampusApp/GameAssets
+          gh release download "$TAG" -p mobile-assets.zip -D /tmp/assets
+          unzip -o /tmp/assets/mobile-assets.zip -d ios/CampusApp/GameAssets
+
+      - name: Generate Xcode project and build unsigned IPA
+        run: |
+          cd ios
+          xcodegen generate
+          xcodebuild \
+            -project GDUPTCampus.xcodeproj \
+            -scheme GDUPTCampus \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath /tmp/ios-build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            clean build
+          mkdir -p /tmp/ipa/Payload
+          cp -r /tmp/ios-build/Build/Products/Release-iphoneos/GDUPTCampus.app /tmp/ipa/Payload/
+          cd /tmp/ipa
+          zip -qr "$GITHUB_WORKSPACE/GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa" Payload
+
+      - name: Upload unsigned IPA to Release
+        run: |
+          ls -lh GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa
+          gh release upload "$TAG" GDUPT-Campus-Simulator-v5.4.28-iOS-Unsigned.ipa --clobber
+
+  deploy-pages:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: v5.4.28
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/configure-pages@v5
+
+      - name: Assemble Pages site and iOS PWA fullscreen edition
+        run: |
+          rm -rf _site && mkdir -p _site/play _site/assets /tmp/assets
+          cp -r docs/* _site/
+          touch _site/.nojekyll
+          gh release download "$TAG" -p mobile-assets.zip -D /tmp/assets
+          unzip -o /tmp/assets/mobile-assets.zip -d _site/play
+          python3 -m pip install -q qrcode pillow
+          python3 - <<'PY'
+          import qrcode
+          qr = qrcode.make("https://penguin1112345.github.io/gdupt-campus-simulator/play/")
+          qr.save("_site/assets/qr-play.png")
+          PY
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
